@@ -107,7 +107,7 @@ class UnknownGCF(Evaluation):
 
     def __init__(
         self,
-        path_db: str = os.path.join("external_data", "gcf1.txt"),
+        path_db: str = os.path.join("external_data", "gcf2.txt"),
         name: str = "chembl",
     ):
         """Init UnknownGCF with the path to the reference database.
